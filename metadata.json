@@ -1,0 +1,6 @@
+{
+  "name": "DualVision AI",
+  "description": "AI-enabled dual-camera simultaneous image capture, on-device neural enhancement, and adaptive compression for Android.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
